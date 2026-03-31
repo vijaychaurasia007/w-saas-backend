@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# TypeScript cache
+.tscache
+
+# Compiled TypeScript files (change 'build' to your actual output directory as specified in tsconfig.json's outDir)
+/build
+/dist
+*.js.map 
+*.d.ts
+!src/**/*.d.ts # Keep declaration files within the source directory if needed
+
+# Environment variables
+.env
+.env.*
+!.env.example # Keep an example file for reference
+
+# Logs and coverage
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+coverage/
+
+# Editor and OS files
+.idea/
+.vs/
+.vscode/
+.DS_Store
+
+# Optional npm cache
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Next.js build output (remove if not using Next.js)
+.next
